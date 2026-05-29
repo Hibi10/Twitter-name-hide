@@ -1,8 +1,8 @@
-# Twitter Name Hide
+# Twitter-Name-Hide
 
 A lightweight Chrome extension that hides your own account information on X (Twitter).
 
-X (Twitter) 上で自分のアカウント情報を非表示にするChrome拡張機能です。
+Twitter (X) 上で自分のアカウント情報を非表示にするChrome拡張機能です。
 
 ---
 
