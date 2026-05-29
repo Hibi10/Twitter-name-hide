@@ -1,7 +1,8 @@
-# X Self Hide
+# Twitter Name Hide
 
-自分のX (Twitter) アカウント情報を非表示にするChrome拡張機能。
-A lightweight Chrome extension that hides your own X (Twitter) account information for privacy and screenshots.
+A lightweight Chrome extension that hides your own account information on X (Twitter).
+
+X (Twitter) 上で自分のアカウント情報を非表示にするChrome拡張機能です。
 
 ---
 
@@ -43,7 +44,7 @@ A lightweight Chrome extension that hides your own X (Twitter) account informati
 1. Download or clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/x-self-hide.git
+git clone https://github.com/Hibi10/Twitter-name-hide.git
 ```
 
 2. Open:
@@ -69,7 +70,7 @@ Load unpacked
 1. このリポジトリをダウンロードまたはclone
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/x-self-hide.git
+git clone https://github.com/Hibi10/Twitter-name-hide.git
 ```
 
 2. Chromeで以下を開く
@@ -89,7 +90,7 @@ chrome://extensions
 # File Structure / ファイル構成
 
 ```txt
-x-self-hide/
+Twitter-name-hide/
 ├── manifest.json
 ├── content.js
 ├── icon.png
@@ -104,11 +105,13 @@ x-self-hide/
 ## English
 
 X/Twitter frequently changes its internal DOM structure.
+
 If the extension stops working after an X update, selectors inside `content.js` may need to be updated.
 
 ## 日本語
 
 X/Twitterは内部DOM構造を頻繁に変更します。
+
 Xのアップデート後に動作しなくなった場合は、`content.js` 内のselector修正が必要になる場合があります。
 
 ---
