@@ -1,0 +1,26 @@
+{
+"manifest_version": 3,
+
+"name": "Twitter Self Privacy Hide",
+
+"version": "1.0.0",
+
+"description": "Hide your own account names and usernames on Twitter.",
+
+"content_scripts": [
+    {
+"matches": [
+        "https://twitter.com/*",
+        "https://x.com/*"
+],
+"js": [
+        "content.js"
+    ],
+"run_at": "document_idle"
+    }
+],
+
+"icons": {
+    "128": "icon.png"
+}
+}

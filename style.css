@@ -1,0 +1,13 @@
+.hidden-text,
+.hidden-text *,
+.hidden-text:hover,
+.hidden-text *:hover {
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    text-shadow: none !important;
+}
+
+.hidden-image,
+.hidden-image:hover {
+    opacity: 0 !important;
+}
