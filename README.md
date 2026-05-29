@@ -104,13 +104,13 @@ Twitter-name-hide/
 
 ## English
 
-X/Twitter frequently changes its internal DOM structure.
+Twitter/X frequently changes its internal DOM structure.
 
 If the extension stops working after an X update, selectors inside `content.js` may need to be updated.
 
 ## 日本語
 
-X/Twitterは内部DOM構造を頻繁に変更します。
+Twitter/Xは内部DOM構造を頻繁に変更します。
 
 Xのアップデート後に動作しなくなった場合は、`content.js` 内のselector修正が必要になる場合があります。
 
